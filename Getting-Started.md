@@ -1,0 +1,1 @@
+Hello this is the getting started page
